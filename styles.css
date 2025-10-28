@@ -1,0 +1,39 @@
+/* HEADER */
+header {
+    background-color: blanchedalmond;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-right {
+    display: flex;
+    padding: 5px;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+    display: block;
+    border: 2px solid black;
+}
+
+
+
+/* MAIN */
+main {
+    background-color: blanchedalmond;
+}
+
+
+
+/* FOOTER */
+footer {
+    background-color: burlywood;
+}
